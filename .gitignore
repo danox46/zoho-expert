@@ -1,0 +1,19 @@
+.env
+.env.*
+*.log
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Local OAuth and runtime state
+.config/
+zoho-tokens.json
+token*.json
+oauth*.json
+secrets/
+
+# Local/generated analysis artifacts
+graphify-out/
+tmp-social-js/
+migration_runs/

@@ -1,0 +1,33 @@
+{
+  "name": "zoho-expert",
+  "version": "0.1.0",
+  "description": "Practical Zoho CRM and operations skills for Codex.",
+  "author": {
+    "name": "Automated & CO"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Zoho Expert",
+    "shortDescription": "Plan, prepare, and execute Zoho CRM work with API-first operating habits.",
+    "longDescription": "Zoho Expert gives Codex structured operating procedures for hands-on Zoho work: API readiness, lead follow-up, CRM migrations, field mapping, workflows, scoring, settings, inventory sync, POS readiness, project templates, and campaign staging from approved content packets. It favors API reads and explicit owner approval before writes.",
+    "developerName": "Automated & CO",
+    "category": "Productivity",
+    "capabilities": [
+      "Zoho API readiness",
+      "Zoho CRM migrations",
+      "Zoho CRM mapping review",
+      "Zoho CRM workflow automation",
+      "Zoho CRM scoring rules",
+      "Lead follow-up orchestration",
+      "Zoho settings administration",
+      "Zoho Shopify inventory sync",
+      "SKU and barcode auditing",
+      "POS hardware readiness",
+      "Project template architecture",
+      "Project delivery queue",
+      "Client delivery status updates",
+      "Zoho campaign staging"
+    ],
+    "defaultPrompt": "Help me prepare and execute Zoho CRM work safely."
+  }
+}
