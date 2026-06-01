@@ -6,6 +6,10 @@ Zoho Expert is a public Codex skill pack for small-business CRM work: API readin
 
 Lightly branded by [Automated & CO](https://automatedandco.danienremoto.com/). The skills are intentionally generic: bring your own Zoho account, organization, fields, forms, scheduling link, and approval policy.
 
+Need help turning this into a working CRM flow? Automated & CO has a focused implementation page here:
+
+https://automatedandco.danienremoto.com/campanas/zoho-expert/?utm_source=github&utm_medium=referral&utm_campaign=zoho_expert_launch_2026_06&utm_content=github_readme_cta&utm_term=repo_reader
+
 ## What is included
 
 - `zoho-api-readiness-wizard`: OAuth, scopes, datacenter, product access, and API troubleshooting.
